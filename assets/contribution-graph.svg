@@ -93,25 +93,25 @@
 <text x="47" y="259.0" class="y-label" text-anchor="end">0</text>
 
   <!-- Area Gradient Under Curve -->
-  <path d="M 62.3 253.0 C 64.7 253.0, 71.9 253.0, 76.8 253.0 C 81.6 253.0, 86.5 262.8, 91.3 253.0 C 96.2 243.2, 101.0 205.4, 105.8 194.3 C 110.7 183.2, 115.5 183.5, 120.4 186.2 C 125.2 188.9, 130.1 199.4, 134.9 210.5 C 139.7 221.7, 144.6 245.9, 149.4 253.0 C 154.3 260.1, 159.1 257.4, 164.0 253.0 C 168.8 248.6, 173.6 226.8, 178.5 226.8 C 183.3 226.8, 188.2 248.6, 193.0 253.0 C 197.9 257.4, 202.7 253.0, 207.5 253.0 C 212.4 253.0, 217.2 261.4, 222.1 253.0 C 226.9 244.6, 231.8 202.4, 236.6 202.4 C 241.4 202.4, 246.3 244.6, 251.1 253.0 C 256.0 261.4, 260.8 253.0, 265.7 253.0 C 270.5 253.0, 275.3 253.0, 280.2 253.0 C 285.0 253.0, 289.9 253.0, 294.7 253.0 C 299.6 253.0, 304.4 253.0, 309.2 253.0 C 314.1 253.0, 318.9 253.0, 323.8 253.0 C 328.6 253.0, 333.5 253.0, 338.3 253.0 C 343.1 253.0, 348.0 253.0, 352.8 253.0 C 357.7 253.0, 362.5 253.0, 367.4 253.0 C 372.2 253.0, 377.0 277.7, 381.9 253.0 C 386.7 228.3, 391.6 105.0, 396.4 105.0 C 401.3 105.0, 406.1 228.3, 410.9 253.0 C 415.8 277.7, 420.6 270.9, 425.5 253.0 C 430.3 235.1, 435.2 162.1, 440.0 145.6 C 444.8 129.0, 449.7 148.3, 454.5 153.7 C 459.4 159.1, 464.2 176.7, 469.1 178.1 C 473.9 179.4, 478.7 149.3, 483.6 161.8 C 488.4 174.3, 493.3 237.8, 498.1 253.0 C 503.0 268.2, 507.8 253.0, 512.6 253.0 C 517.5 253.0, 522.3 260.1, 527.2 253.0 C 532.0 245.9, 536.9 210.5, 541.7 210.5 C 546.5 210.5, 551.4 245.9, 556.2 253.0 C 561.1 260.1, 565.9 258.7, 570.8 253.0 C 575.6 247.3, 580.4 218.6, 585.3 218.6 C 590.1 218.6, 595.0 247.3, 599.8 253.0 C 604.7 258.7, 609.5 253.0, 614.3 253.0 C 619.2 253.0, 624.0 253.0, 628.9 253.0 C 633.7 253.0, 638.6 253.0, 643.4 253.0 C 648.2 253.0, 653.1 253.0, 657.9 253.0 C 662.8 253.0, 667.6 260.1, 672.5 253.0 C 677.3 245.9, 682.1 210.5, 687.0 210.5 C 691.8 210.5, 696.7 245.9, 701.5 253.0 C 706.4 260.1, 711.2 272.3, 716.0 253.0 C 720.9 233.7, 725.7 137.5, 730.6 137.5 C 735.4 137.5, 740.3 236.8, 745.1 253.0 C 749.9 269.2, 754.8 234.9, 759.6 234.9 C 764.5 234.9, 769.3 250.0, 774.2 253.0 C 779.0 256.0, 783.8 256.0, 788.7 253.0 C 793.5 250.0, 798.4 234.9, 803.2 234.9 C 808.1 234.9, 815.3 250.0, 817.7 253.0 L 817.7 255 L 62.3 255 Z" fill="url(#areaGrad)" />
+  <path d="M 62.3 253.0 C 64.7 253.0, 71.9 262.8, 76.8 253.0 C 81.6 243.2, 86.5 205.4, 91.3 194.3 C 96.2 183.2, 101.0 183.5, 105.8 186.2 C 110.7 188.9, 115.5 199.4, 120.4 210.5 C 125.2 221.7, 130.1 245.9, 134.9 253.0 C 139.7 260.1, 144.6 257.4, 149.4 253.0 C 154.3 248.6, 159.1 226.8, 164.0 226.8 C 168.8 226.8, 173.6 248.6, 178.5 253.0 C 183.3 257.4, 188.2 253.0, 193.0 253.0 C 197.9 253.0, 202.7 261.4, 207.5 253.0 C 212.4 244.6, 217.2 202.4, 222.1 202.4 C 226.9 202.4, 231.8 244.6, 236.6 253.0 C 241.4 261.4, 246.3 253.0, 251.1 253.0 C 256.0 253.0, 260.8 253.0, 265.7 253.0 C 270.5 253.0, 275.3 253.0, 280.2 253.0 C 285.0 253.0, 289.9 253.0, 294.7 253.0 C 299.6 253.0, 304.4 253.0, 309.2 253.0 C 314.1 253.0, 318.9 253.0, 323.8 253.0 C 328.6 253.0, 333.5 253.0, 338.3 253.0 C 343.1 253.0, 348.0 253.0, 352.8 253.0 C 357.7 253.0, 362.5 277.7, 367.4 253.0 C 372.2 228.3, 377.0 105.0, 381.9 105.0 C 386.7 105.0, 391.6 228.3, 396.4 253.0 C 401.3 277.7, 406.1 270.9, 410.9 253.0 C 415.8 235.1, 420.6 162.1, 425.5 145.6 C 430.3 129.0, 435.2 148.3, 440.0 153.7 C 444.8 159.1, 449.7 176.7, 454.5 178.1 C 459.4 179.4, 464.2 149.3, 469.1 161.8 C 473.9 174.3, 478.7 237.8, 483.6 253.0 C 488.4 268.2, 493.3 253.0, 498.1 253.0 C 503.0 253.0, 507.8 260.1, 512.6 253.0 C 517.5 245.9, 522.3 210.5, 527.2 210.5 C 532.0 210.5, 536.9 245.9, 541.7 253.0 C 546.5 260.1, 551.4 258.7, 556.2 253.0 C 561.1 247.3, 565.9 218.6, 570.8 218.6 C 575.6 218.6, 580.4 247.3, 585.3 253.0 C 590.1 258.7, 595.0 253.0, 599.8 253.0 C 604.7 253.0, 609.5 253.0, 614.3 253.0 C 619.2 253.0, 624.0 253.0, 628.9 253.0 C 633.7 253.0, 638.6 253.0, 643.4 253.0 C 648.2 253.0, 653.1 260.1, 657.9 253.0 C 662.8 245.9, 667.6 210.5, 672.5 210.5 C 677.3 210.5, 682.1 245.9, 687.0 253.0 C 691.8 260.1, 696.7 272.3, 701.5 253.0 C 706.4 233.7, 711.2 137.5, 716.0 137.5 C 720.9 137.5, 725.7 236.8, 730.6 253.0 C 735.4 269.2, 740.3 234.9, 745.1 234.9 C 749.9 234.9, 754.8 250.0, 759.6 253.0 C 764.5 256.0, 769.3 256.0, 774.2 253.0 C 779.0 250.0, 783.8 234.9, 788.7 234.9 C 793.5 234.9, 798.4 250.0, 803.2 253.0 C 808.1 256.0, 815.3 253.0, 817.7 253.0 L 817.7 255 L 62.3 255 Z" fill="url(#areaGrad)" />
 
   <!-- Smoothed Trendline Curve -->
-  <path d="M 62.3 253.0 C 64.7 253.0, 71.9 253.0, 76.8 253.0 C 81.6 253.0, 86.5 262.8, 91.3 253.0 C 96.2 243.2, 101.0 205.4, 105.8 194.3 C 110.7 183.2, 115.5 183.5, 120.4 186.2 C 125.2 188.9, 130.1 199.4, 134.9 210.5 C 139.7 221.7, 144.6 245.9, 149.4 253.0 C 154.3 260.1, 159.1 257.4, 164.0 253.0 C 168.8 248.6, 173.6 226.8, 178.5 226.8 C 183.3 226.8, 188.2 248.6, 193.0 253.0 C 197.9 257.4, 202.7 253.0, 207.5 253.0 C 212.4 253.0, 217.2 261.4, 222.1 253.0 C 226.9 244.6, 231.8 202.4, 236.6 202.4 C 241.4 202.4, 246.3 244.6, 251.1 253.0 C 256.0 261.4, 260.8 253.0, 265.7 253.0 C 270.5 253.0, 275.3 253.0, 280.2 253.0 C 285.0 253.0, 289.9 253.0, 294.7 253.0 C 299.6 253.0, 304.4 253.0, 309.2 253.0 C 314.1 253.0, 318.9 253.0, 323.8 253.0 C 328.6 253.0, 333.5 253.0, 338.3 253.0 C 343.1 253.0, 348.0 253.0, 352.8 253.0 C 357.7 253.0, 362.5 253.0, 367.4 253.0 C 372.2 253.0, 377.0 277.7, 381.9 253.0 C 386.7 228.3, 391.6 105.0, 396.4 105.0 C 401.3 105.0, 406.1 228.3, 410.9 253.0 C 415.8 277.7, 420.6 270.9, 425.5 253.0 C 430.3 235.1, 435.2 162.1, 440.0 145.6 C 444.8 129.0, 449.7 148.3, 454.5 153.7 C 459.4 159.1, 464.2 176.7, 469.1 178.1 C 473.9 179.4, 478.7 149.3, 483.6 161.8 C 488.4 174.3, 493.3 237.8, 498.1 253.0 C 503.0 268.2, 507.8 253.0, 512.6 253.0 C 517.5 253.0, 522.3 260.1, 527.2 253.0 C 532.0 245.9, 536.9 210.5, 541.7 210.5 C 546.5 210.5, 551.4 245.9, 556.2 253.0 C 561.1 260.1, 565.9 258.7, 570.8 253.0 C 575.6 247.3, 580.4 218.6, 585.3 218.6 C 590.1 218.6, 595.0 247.3, 599.8 253.0 C 604.7 258.7, 609.5 253.0, 614.3 253.0 C 619.2 253.0, 624.0 253.0, 628.9 253.0 C 633.7 253.0, 638.6 253.0, 643.4 253.0 C 648.2 253.0, 653.1 253.0, 657.9 253.0 C 662.8 253.0, 667.6 260.1, 672.5 253.0 C 677.3 245.9, 682.1 210.5, 687.0 210.5 C 691.8 210.5, 696.7 245.9, 701.5 253.0 C 706.4 260.1, 711.2 272.3, 716.0 253.0 C 720.9 233.7, 725.7 137.5, 730.6 137.5 C 735.4 137.5, 740.3 236.8, 745.1 253.0 C 749.9 269.2, 754.8 234.9, 759.6 234.9 C 764.5 234.9, 769.3 250.0, 774.2 253.0 C 779.0 256.0, 783.8 256.0, 788.7 253.0 C 793.5 250.0, 798.4 234.9, 803.2 234.9 C 808.1 234.9, 815.3 250.0, 817.7 253.0" fill="none" stroke="url(#trendStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 62.3 253.0 C 64.7 253.0, 71.9 262.8, 76.8 253.0 C 81.6 243.2, 86.5 205.4, 91.3 194.3 C 96.2 183.2, 101.0 183.5, 105.8 186.2 C 110.7 188.9, 115.5 199.4, 120.4 210.5 C 125.2 221.7, 130.1 245.9, 134.9 253.0 C 139.7 260.1, 144.6 257.4, 149.4 253.0 C 154.3 248.6, 159.1 226.8, 164.0 226.8 C 168.8 226.8, 173.6 248.6, 178.5 253.0 C 183.3 257.4, 188.2 253.0, 193.0 253.0 C 197.9 253.0, 202.7 261.4, 207.5 253.0 C 212.4 244.6, 217.2 202.4, 222.1 202.4 C 226.9 202.4, 231.8 244.6, 236.6 253.0 C 241.4 261.4, 246.3 253.0, 251.1 253.0 C 256.0 253.0, 260.8 253.0, 265.7 253.0 C 270.5 253.0, 275.3 253.0, 280.2 253.0 C 285.0 253.0, 289.9 253.0, 294.7 253.0 C 299.6 253.0, 304.4 253.0, 309.2 253.0 C 314.1 253.0, 318.9 253.0, 323.8 253.0 C 328.6 253.0, 333.5 253.0, 338.3 253.0 C 343.1 253.0, 348.0 253.0, 352.8 253.0 C 357.7 253.0, 362.5 277.7, 367.4 253.0 C 372.2 228.3, 377.0 105.0, 381.9 105.0 C 386.7 105.0, 391.6 228.3, 396.4 253.0 C 401.3 277.7, 406.1 270.9, 410.9 253.0 C 415.8 235.1, 420.6 162.1, 425.5 145.6 C 430.3 129.0, 435.2 148.3, 440.0 153.7 C 444.8 159.1, 449.7 176.7, 454.5 178.1 C 459.4 179.4, 464.2 149.3, 469.1 161.8 C 473.9 174.3, 478.7 237.8, 483.6 253.0 C 488.4 268.2, 493.3 253.0, 498.1 253.0 C 503.0 253.0, 507.8 260.1, 512.6 253.0 C 517.5 245.9, 522.3 210.5, 527.2 210.5 C 532.0 210.5, 536.9 245.9, 541.7 253.0 C 546.5 260.1, 551.4 258.7, 556.2 253.0 C 561.1 247.3, 565.9 218.6, 570.8 218.6 C 575.6 218.6, 580.4 247.3, 585.3 253.0 C 590.1 258.7, 595.0 253.0, 599.8 253.0 C 604.7 253.0, 609.5 253.0, 614.3 253.0 C 619.2 253.0, 624.0 253.0, 628.9 253.0 C 633.7 253.0, 638.6 253.0, 643.4 253.0 C 648.2 253.0, 653.1 260.1, 657.9 253.0 C 662.8 245.9, 667.6 210.5, 672.5 210.5 C 677.3 210.5, 682.1 245.9, 687.0 253.0 C 691.8 260.1, 696.7 272.3, 701.5 253.0 C 706.4 233.7, 711.2 137.5, 716.0 137.5 C 720.9 137.5, 725.7 236.8, 730.6 253.0 C 735.4 269.2, 740.3 234.9, 745.1 234.9 C 749.9 234.9, 754.8 250.0, 759.6 253.0 C 764.5 256.0, 769.3 256.0, 774.2 253.0 C 779.0 250.0, 783.8 234.9, 788.7 234.9 C 793.5 234.9, 798.4 250.0, 803.2 253.0 C 808.1 256.0, 815.3 253.0, 817.7 253.0" fill="none" stroke="url(#trendStroke)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
 
   <!-- Contribution Bars -->
   <rect x="57.0" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="71.5" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="86.1" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="100.6" y="194.3" width="10.5" height="60.7" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>6 contributions week of 2026-01-04</title></rect>
-  <rect x="115.1" y="186.2" width="10.5" height="68.8" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>7 contributions week of 2026-01-11</title></rect>
-  <rect x="129.7" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-01-18</title></rect>
+  <rect x="86.1" y="194.3" width="10.5" height="60.7" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>6 contributions week of 2026-01-04</title></rect>
+  <rect x="100.6" y="186.2" width="10.5" height="68.8" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>7 contributions week of 2026-01-11</title></rect>
+  <rect x="115.1" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-01-18</title></rect>
+  <rect x="129.7" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="144.2" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="158.7" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="173.2" y="226.8" width="10.5" height="28.2" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>2 contributions week of 2026-02-08</title></rect>
+  <rect x="158.7" y="226.8" width="10.5" height="28.2" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>2 contributions week of 2026-02-08</title></rect>
+  <rect x="173.2" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="187.8" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="202.3" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="216.8" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="231.4" y="202.4" width="10.5" height="52.6" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>5 contributions week of 2026-03-08</title></rect>
+  <rect x="216.8" y="202.4" width="10.5" height="52.6" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>5 contributions week of 2026-03-08</title></rect>
+  <rect x="231.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="245.9" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="260.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="274.9" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
@@ -121,51 +121,51 @@
   <rect x="333.1" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="347.6" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="362.1" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="376.6" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="391.2" y="105.0" width="10.5" height="150.0" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>17 contributions week of 2026-05-24</title></rect>
+  <rect x="376.6" y="105.0" width="10.5" height="150.0" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>17 contributions week of 2026-05-24</title></rect>
+  <rect x="391.2" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="405.7" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="420.2" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="434.8" y="145.6" width="10.5" height="109.4" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>12 contributions week of 2026-06-14</title></rect>
-  <rect x="449.3" y="153.7" width="10.5" height="101.3" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>11 contributions week of 2026-06-21</title></rect>
-  <rect x="463.8" y="178.1" width="10.5" height="76.9" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>8 contributions week of 2026-06-28</title></rect>
-  <rect x="478.3" y="161.8" width="10.5" height="93.2" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>10 contributions week of 2026-07-05</title></rect>
+  <rect x="420.2" y="145.6" width="10.5" height="109.4" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>12 contributions week of 2026-06-14</title></rect>
+  <rect x="434.8" y="153.7" width="10.5" height="101.3" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>11 contributions week of 2026-06-21</title></rect>
+  <rect x="449.3" y="178.1" width="10.5" height="76.9" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>8 contributions week of 2026-06-28</title></rect>
+  <rect x="463.8" y="161.8" width="10.5" height="93.2" rx="3.5" ry="3.5" fill="url(#vibrantCyanGrad)" class="glow-bar-cyan"><title>10 contributions week of 2026-07-05</title></rect>
+  <rect x="478.3" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="492.9" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="507.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="521.9" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="536.4" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-08-02</title></rect>
+  <rect x="521.9" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-08-02</title></rect>
+  <rect x="536.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="551.0" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="565.5" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="580.0" y="218.6" width="10.5" height="36.4" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>3 contributions week of 2026-08-23</title></rect>
+  <rect x="565.5" y="218.6" width="10.5" height="36.4" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>3 contributions week of 2026-08-23</title></rect>
+  <rect x="580.0" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="594.6" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="609.1" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="623.6" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="638.1" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="652.7" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="667.2" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="681.7" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-10-11</title></rect>
+  <rect x="667.2" y="210.5" width="10.5" height="44.5" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>4 contributions week of 2026-10-11</title></rect>
+  <rect x="681.7" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="696.3" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="710.8" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="725.3" y="137.5" width="10.5" height="117.5" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>13 contributions week of 2026-11-01</title></rect>
-  <rect x="739.8" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="754.4" y="234.9" width="10.5" height="20.1" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>1 contributions week of 2026-11-15</title></rect>
+  <rect x="710.8" y="137.5" width="10.5" height="117.5" rx="3.5" ry="3.5" fill="url(#peakGreenGrad)" class="glow-bar"><title>13 contributions week of 2026-11-01</title></rect>
+  <rect x="725.3" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
+  <rect x="739.8" y="234.9" width="10.5" height="20.1" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>1 contributions week of 2026-11-15</title></rect>
+  <rect x="754.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="768.9" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="783.4" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
-  <rect x="798.0" y="234.9" width="10.5" height="20.1" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>1 contributions week of 2026-12-06</title></rect>
+  <rect x="783.4" y="234.9" width="10.5" height="20.1" rx="3.5" ry="3.5" fill="url(#electricBlueGrad)" class="glow-bar-blue"><title>1 contributions week of 2026-12-06</title></rect>
+  <rect x="798.0" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
   <rect x="812.5" y="251.0" width="10.5" height="4.0" rx="2" ry="2" fill="#131D2E" opacity="0.65" />
 
   <!-- Month Labels on X-Axis -->
-  <text x="105.8" y="279" class="axis-label" text-anchor="middle">Jan</text>
-  <text x="164.0" y="279" class="axis-label" text-anchor="middle">Feb</text>
-  <text x="222.1" y="279" class="axis-label" text-anchor="middle">Mar</text>
-  <text x="294.7" y="279" class="axis-label" text-anchor="middle">Apr</text>
-  <text x="352.8" y="279" class="axis-label" text-anchor="middle">May</text>
-  <text x="425.5" y="279" class="axis-label" text-anchor="middle">Jun</text>
-  <text x="483.6" y="279" class="axis-label" text-anchor="middle">Jul</text>
-  <text x="541.7" y="279" class="axis-label" text-anchor="middle">Aug</text>
-  <text x="614.3" y="279" class="axis-label" text-anchor="middle">Sep</text>
-  <text x="672.5" y="279" class="axis-label" text-anchor="middle">Oct</text>
-  <text x="730.6" y="279" class="axis-label" text-anchor="middle">Nov</text>
-  <text x="803.2" y="279" class="axis-label" text-anchor="middle">Dec</text>
+  <text x="91.3" y="279" class="axis-label" text-anchor="middle">Jan</text>
+  <text x="149.4" y="279" class="axis-label" text-anchor="middle">Feb</text>
+  <text x="207.5" y="279" class="axis-label" text-anchor="middle">Mar</text>
+  <text x="280.2" y="279" class="axis-label" text-anchor="middle">Apr</text>
+  <text x="338.3" y="279" class="axis-label" text-anchor="middle">May</text>
+  <text x="410.9" y="279" class="axis-label" text-anchor="middle">Jun</text>
+  <text x="469.1" y="279" class="axis-label" text-anchor="middle">Jul</text>
+  <text x="527.2" y="279" class="axis-label" text-anchor="middle">Aug</text>
+  <text x="599.8" y="279" class="axis-label" text-anchor="middle">Sep</text>
+  <text x="657.9" y="279" class="axis-label" text-anchor="middle">Oct</text>
+  <text x="716.0" y="279" class="axis-label" text-anchor="middle">Nov</text>
+  <text x="788.7" y="279" class="axis-label" text-anchor="middle">Dec</text>
 
   <!-- Footer Activity Summary -->
   <g transform="translate(55, 304)">
